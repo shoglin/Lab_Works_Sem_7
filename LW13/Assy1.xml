@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<SimscapeMultibodyImportXML version="2.0" xmlns="urn:mathworks:SimscapeMultibody:import" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+<Created by="" on="12/01/26||12:58:01" using="Simscape Multibody Link Version 7.4" from="SolidWorks 32.5.0"/>
+<ModelUnits mass="kilogram" length="millimeter"/>
+<DataUnits mass="kilogram" length="meter"/>
+<RootAssembly name="" uid="" version="179">
+<AssemblyFile name="" type="SolidWorks Assembly"/>
+<InstanceTree>
+<Instance name="Деталь2^Сборка1-1" uid="Деталь2^Сборка1-1" entityUid="Деталь2^Сборка1*:*По умолчанию">
+<Transform>
+<Rotation>0.83394087379898685 0.22121171173772644 -0.50557689583034504 -0.23196090025733013 0.97179247947781178 0.042585415134483114 0.500736217742627 0.081760353597769828 0.86172993728915803</Rotation>
+<Translation>-0.00528929528556273 -0.0012272031604814387 -0.0090664055129186343</Translation>
+</Transform>
+</Instance>
+<Instance name="Деталь3-1" uid="Деталь3-1" entityUid="Деталь3*:*По умолчанию">
+<Transform>
+<Rotation>0.86270404075382068 0.01156462146313797 -0.50557689583034193 0.011564621463135917 0.99902589653533902 0.042585415134484127 0.50557689583034204 -0.042585415134483572 0.8617299372891597</Rotation>
+<Translation>0.0001489560335521494 0.022350751800543554 -0.0082014277648194862</Translation>
+</Transform>
+</Instance>
+</InstanceTree>
+<Constraints>
+<Concentric name="Концентричный3">
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>Деталь2^Сборка1-1</Uid>
+</InstancePath>
+<Position>0 0.022190862576716899 -0.00049999999999999958</Position>
+<Axis>-1.6653345369377348e-16 0 1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="cylinder">
+<InstancePath>
+<Uid>Деталь3-1</Uid>
+</InstancePath>
+<Position>0 -0.0020576313568137702 0.0025000000000000005</Position>
+<Axis>0 0 -1</Axis>
+</ConstraintGeometry>
+</Concentric>
+<Coincident name="Совпадение2">
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Деталь2^Сборка1-1</Uid>
+</InstancePath>
+<Position>0 0.022190862576716899 -0.00049999999999999958</Position>
+<Axis>1.6653345369377348e-16 0 -1</Axis>
+</ConstraintGeometry>
+<ConstraintGeometry geomType="plane">
+<InstancePath>
+<Uid>Деталь3-1</Uid>
+</InstancePath>
+<Position>0 0 0.00050000000000000131</Position>
+<Axis>0 0 1</Axis>
+</ConstraintGeometry>
+</Coincident>
+</Constraints>
+</RootAssembly>
+<Assemblies>
+</Assemblies>
+<Parts>
+<Part name="Деталь2^Сборка1" uid="Деталь2^Сборка1*:*По умолчанию" version="161">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="Сборка1.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.004674535517058956</Mass>
+<CenterOfMass>4.2261226763483674e-13 0.010717847402726754 0</CenterOfMass>
+<Inertia>1.9794080532185634e-07 2.0935786804245827e-08 1.9898405225930795e-07 0 0 0</Inertia>
+</MassProperties>
+<GeometryFile name="Деталь2-Сборка1_По умолчанию_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.792156862745098" g="0.81960784313725488" b="0.93333333333333335" a="1"/>
+<Diffuse r="0.792156862745098" g="0.81960784313725488" b="0.93333333333333335" a="1"/>
+<Specular r="0.396078431372549" g="0.40980392156862744" b="0.46666666666666667" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+<Part name="Деталь3" uid="Деталь3*:*По умолчанию" version="165">
+<ModelUnits mass="kilogram" length="millimeter"/>
+<PartFile name="Деталь3.SLDPRT" type="SolidWorks Part"/>
+<MassProperties>
+<Mass>0.0065346319860324405</Mass>
+<CenterOfMass>-4.0850019369566668e-13 0.010032208983556834 1.1249794671089825e-05</CenterOfMass>
+<Inertia>3.0013636857663096e-07 4.1439677342348812e-08 3.0447214110950612e-07 8.8876367415533566e-10 0 0</Inertia>
+</MassProperties>
+<GeometryFile name="Деталь3_По умолчанию_sldprt.STEP" type="STEP"/>
+<VisualProperties>
+<Ambient r="0.792156862745098" g="0.81960784313725488" b="0.93333333333333335" a="1"/>
+<Diffuse r="0.792156862745098" g="0.81960784313725488" b="0.93333333333333335" a="1"/>
+<Specular r="0.396078431372549" g="0.40980392156862744" b="0.46666666666666667" a="1"/>
+<Emissive r="0" g="0" b="0" a="1"/>
+<Shininess>0.3125</Shininess>
+</VisualProperties>
+</Part>
+</Parts>
+</SimscapeMultibodyImportXML>
